@@ -12,7 +12,7 @@
 
 | Proje | Donanım | Depo |
 | :--- | :--- | :--- |
-| **Mini-Sumo Robot** | Arduino Nano · QTR Çizgi Sensörü · IR Rakip Sensörleri | [`proje-robotik-minisumo`](https://github.com/IBMTAL-Academy/proje-robotik-minisumo) |
+| **Mini-Sumo Robot** | Arduino Nano · QTR Çizgi Sensörü · IR Rakip Sensörleri | [`Proje-Robotik-MiniSumo`](https://github.com/IBMTAL-Academy/Proje-Robotik-MiniSumo) |
 
 ## Ders Konu Başlıkları
 
@@ -23,7 +23,7 @@
 
 ## Yeni Robotik Projesi Başlatma
 
-Yeni bir robotik projesi için önce [`proje-takip-merkezi`](https://github.com/IBMTAL-Academy/proje-takip-merkezi) reposunda `ders: robotik` etiketiyle bir Proje Takip Kartı açın, ardından organizasyonda `proje-robotik-<proje-adi>` biçiminde yeni depo oluşturun.
+Yeni bir robotik projesi için önce [`Proje-Takip-Merkezi`](https://github.com/IBMTAL-Academy/Proje-Takip-Merkezi) reposunda `ders: robotik` etiketiyle bir Proje Takip Kartı açın, ardından organizasyonda `Proje-Robotik-<Proje-Adi>` biçiminde yeni depo oluşturun.
 
 <br/>
 
